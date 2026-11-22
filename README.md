@@ -15,7 +15,7 @@ Each topic gets its own numbered folder with `notes.md` (5-step framework) and, 
 - [ ] 4. [Networking essentials](https://www.hellointerview.com/learn/system-design/core-concepts/networking-essentials)
 - [ ] 5. [API design](https://www.hellointerview.com/learn/system-design/core-concepts/api-design)
 - [ ] 6. [Data modeling](https://www.hellointerview.com/learn/system-design/core-concepts/data-modeling)
-- [ ] 7. [DB indexing](https://www.hellointerview.com/learn/system-design/core-concepts/db-indexing)
+- [x] 7. [DB indexing](https://www.hellointerview.com/learn/system-design/core-concepts/db-indexing)
 - [ ] 8. [Caching](https://www.hellointerview.com/learn/system-design/core-concepts/caching)
 - [ ] 9. [Sharding](https://www.hellointerview.com/learn/system-design/core-concepts/sharding)
 - [ ] 10. [Consistent hashing](https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing)
