@@ -19,7 +19,7 @@ Each topic gets its own numbered folder with `notes.md` (5-step framework) and, 
 - [ ] 8. [Caching](https://www.hellointerview.com/learn/system-design/core-concepts/caching)
 - [x] 9. [Sharding](https://www.hellointerview.com/learn/system-design/core-concepts/sharding)
 - [x] 10. [Consistent hashing](https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing)
-- [ ] 11. [CAP theorem](https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem)
+- [x] 11. [CAP theorem](https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem)
 
 ### Phase 3 — Patterns (~1 week)
 - [ ] 12. [Scaling reads](https://www.hellointerview.com/learn/system-design/patterns/scaling-reads)
